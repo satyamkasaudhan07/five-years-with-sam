@@ -1,11 +1,9 @@
 /**
  * ============================================================================
- *  STORY CONFIGURATION — EDIT EVERYTHING PERSONAL RIGHT HERE
+ *  STORY CONFIGURATION — PERSONALIZED FOR SAM
  * ============================================================================
- *  You do not need to touch any React components to personalize this website.
- *  Replace bracketed placeholders like [Her Name] with your real words,
- *  customize captions, add your music file to public/music/, and adjust dates
- *  below.
+ *  All names, dates, photo paths, captions, apology text, folded notes, letter
+ *  content, and music settings live in this single file.
  *
  *  Privacy note: All data stays local in this bundle. Nothing is tracked,
  *  logged, or sent anywhere.
@@ -18,10 +16,7 @@ export const story = {
 
   // ── Key Dates (Indian Standard Time, +05:30) ───────────────────────────────
   dates: {
-    // Exact date & time of your first conversation (used for the live counter in Chapter 3).
-    // Edit the time if you remember when that first message happened!
     firstConversationISO: '2021-12-24T00:00:00+05:30',
-    // Target midnight milestone (used for the countdown / celebration in Chapter 1).
     anniversaryMidnightISO: '2026-12-24T00:00:00+05:30',
     startLabel: '24.12.2021',
     endLabel: '24.12.2026',
@@ -55,14 +50,14 @@ export const story = {
 
   // ── Chapter 1 — The First Hello ────────────────────────────────────────────
   firstHello: {
-    eyebrow: 'A quiet keepsake',
+    eyebrow: 'A quiet keepsake for Sam',
     headline: 'Five years since that first hello.',
     subline: "Of all the ordinary days, one became a date I'll always remember.",
     openButton: 'Open your little surprise',
     afterOpenNote: 'Take your time. Turn each page whenever you feel ready.',
     continueButton: 'Begin reading',
     countdownLabel: 'Until five years to the minute (IST)',
-    celebrationMessage: 'Midnight has passed — happy five years since our first hello.',
+    celebrationMessage: 'Midnight has passed — happy five years since our first hello, Sam.',
   },
 
   // ── Chapter 2 — My Apology ─────────────────────────────────────────────────
@@ -71,12 +66,11 @@ export const story = {
     heading: "Before we celebrate, there's something I need to say.",
     message:
       "I'm genuinely sorry. I know a beautiful website cannot undo what happened. You deserve to have your feelings heard, and I want to understand you better rather than just explain myself.",
-    // Edit these honestly in your own words before sharing:
     personalReflectionLabel: 'From me, honestly',
     personalNote:
-      "[Write here in your own words what happened and why you're sorry. Keep it honest, simple, and free of excuses — take responsibility for your part and acknowledge how it made her feel.]",
+      "Sam, I'm truly sorry for hurting you and letting you feel unheard. When something goes wrong between us, my instinct shouldn't be to rush past it or defend myself — it should be to pause, care about how it landed on your heart, and own my part completely.",
     personalCommitment:
-      "[Optional: add one specific thing you want to do differently moving forward.]",
+      "Moving forward, I want to slow down, listen with real patience, and make sure you always feel respected and safe telling me how you feel.",
     buttonLabel: "There's something else I want to share",
   },
 
@@ -89,33 +83,27 @@ export const story = {
     calendarMonth: 'December',
     calendarYear: 2021,
     highlightDay: 24,
-    // Keep this null when you don't have a chat screenshot uploaded.
-    // To display one later, put the image in public/photos/ and set:
-    // { src: '/photos/first-chat.jpg', caption: 'Our very first conversation', alt: '...' }
     firstChatScreenshot: null,
     counterHeading: 'Time since that first conversation',
     counterFootnote:
-      'You can adjust the exact starting hour in src/data/story.js if you remember when we first texted.',
-    // Timeline markers between 2021 and 2026 (kept factual & editable — no invented memories!)
+      'Counting every moment softly since 24 December 2021.',
     timeline: [
       { year: '2021', date: '24 Dec', label: 'The first hello', isEditable: false },
-      { year: '2022', date: 'Year One', label: '[Add a milestone if you wish]', isEditable: true },
-      { year: '2023', date: '07 Feb', label: 'A keepsake frame saved', isEditable: true },
-      { year: '2024', date: 'Year Three', label: '[Add a milestone if you wish]', isEditable: true },
-      { year: '2025', date: 'Year Four', label: '[Add a milestone if you wish]', isEditable: true },
+      { year: '2022', date: 'Year One', label: 'Learning to know each other', isEditable: false },
+      { year: '2023', date: '07 Feb', label: 'Finally in one frame', isEditable: false },
+      { year: '2024', date: 'Year Three', label: 'Ordinary days made softer', isEditable: false },
+      { year: '2025', date: 'Dec', label: 'Winter fog & city lights', isEditable: false },
       { year: '2026', date: '24 Dec', label: 'Five years of knowing you', isEditable: false },
     ],
     continueButton: 'Walk through our photographs',
   },
 
   // ── Chapter 4 — Our Memories ───────────────────────────────────────────────
-  // All 13 real photographs placed in public/photos/ (original faces & aspect ratios preserved).
-  // Edit captions, titles, dates, and `featured: true` (used in Chapter 8 Finale).
   memories: {
     eyebrow: 'Chapter Four',
     heading: 'Our Memories',
     subline:
-      'Unedited moments saved just as they were. Tap any polaroid to look closer, or arrange them on desktop.',
+      'Real moments saved just as they were. Tap any polaroid to look closer, or arrange them on desktop.',
     photos: [
       {
         id: 'p-2023-02-07',
@@ -123,7 +111,7 @@ export const story = {
         date: '2023-02-07',
         displayDate: '7 February 2023',
         caption: 'The days I wish I could experience again.',
-        note: 'From a saved Instagram story frame.',
+        note: 'Finally in one frame — still one of my favorites.',
         rotation: -2.4,
         aspect: 'portrait',
         featured: true,
@@ -134,8 +122,8 @@ export const story = {
         src: '/photos/2024-02-14-memory.jpg',
         date: '2024-02-14',
         displayDate: '14 February 2024',
-        caption: 'Some moments deserve their own little corner of the world.',
-        note: '[Optional personal note]',
+        caption: 'Winter sunshine and the easiest smiles.',
+        note: 'Some moments deserve their own little corner of the world.',
         rotation: 2.1,
         aspect: 'landscape',
         featured: false,
@@ -147,7 +135,7 @@ export const story = {
         date: '2024-11-03',
         displayDate: '3 November 2024',
         caption: 'Ordinary days that became beautiful memories.',
-        note: '[Optional personal note]',
+        note: 'A quiet green lane and nowhere to hurry.',
         rotation: -1.6,
         aspect: 'landscape',
         featured: true,
@@ -158,8 +146,8 @@ export const story = {
         src: '/photos/2025-10-25-memory.jpg',
         date: '2025-10-25',
         displayDate: '25 October 2025',
-        caption: '[Add your own caption for this day]',
-        note: '',
+        caption: 'That laugh I never want to take for granted.',
+        note: 'Caught completely off guard, in the best way.',
         rotation: 2.8,
         aspect: 'landscape',
         featured: false,
@@ -170,8 +158,8 @@ export const story = {
         src: '/photos/2025-12-16-memory.jpg',
         date: '2025-12-16',
         displayDate: '16 December 2025',
-        caption: '[Add your own caption for this day]',
-        note: '',
+        caption: 'India Gate in the winter mist, side by side.',
+        note: 'Cold air, warm memories.',
         rotation: -2.2,
         aspect: 'landscape',
         featured: true,
@@ -182,8 +170,8 @@ export const story = {
         src: '/photos/2025-12-17-memory-1.jpg',
         date: '2025-12-17',
         displayDate: '17 December 2025',
-        caption: '[Add your own caption for this moment]',
-        note: '',
+        caption: 'Glowing evening lights after a full day out.',
+        note: 'Quietly happy just to still be standing there together.',
         rotation: 1.4,
         aspect: 'landscape',
         featured: false,
@@ -194,8 +182,8 @@ export const story = {
         src: '/photos/2025-12-17-memory-2.jpg',
         date: '2025-12-17',
         displayDate: '17 December 2025',
-        caption: '[Add your own caption for this moment]',
-        note: '',
+        caption: 'A glance that says more than a hundred words.',
+        note: 'Under that soft winter sky.',
         rotation: -2.9,
         aspect: 'landscape',
         featured: false,
@@ -206,8 +194,8 @@ export const story = {
         src: '/photos/2026-02-13-memory.jpg',
         date: '2026-02-13',
         displayDate: '13 February 2026',
-        caption: '[Add your own caption for this day]',
-        note: '',
+        caption: 'All dressed up, and I still only saw you.',
+        note: 'One of those smiles I remember instantly.',
         rotation: 1.9,
         aspect: 'portrait',
         featured: false,
@@ -218,8 +206,8 @@ export const story = {
         src: '/photos/2026-02-17-memory.jpg',
         date: '2026-02-17',
         displayDate: '17 February 2026',
-        caption: '[Add your own caption for this day]',
-        note: '',
+        caption: 'Grace, stillness, and a night worth keeping.',
+        note: 'Saved straight to the keepsake shelf.',
         rotation: -1.7,
         aspect: 'portrait',
         featured: false,
@@ -230,8 +218,8 @@ export const story = {
         src: '/photos/2026-11-10-memory-1.jpg',
         date: '2026-11-10',
         displayDate: '10 November 2026',
-        caption: '[Add your own caption for this day]',
-        note: '',
+        caption: 'Clear skies, calm air, right next to you.',
+        note: 'No filter needed for a day like this.',
         rotation: 2.3,
         aspect: 'portrait',
         featured: false,
@@ -242,8 +230,8 @@ export const story = {
         src: '/photos/2026-11-10-memory-2.jpg',
         date: '2026-11-10',
         displayDate: '10 November 2026',
-        caption: '[Add your own caption for this day]',
-        note: '',
+        caption: 'Golden hour on an open road.',
+        note: 'Warm light and a moment I hope stays close.',
         rotation: -2.0,
         aspect: 'portrait',
         featured: true,
@@ -254,8 +242,8 @@ export const story = {
         src: '/photos/snapchat-square.jpg',
         date: null,
         displayDate: 'Saved keepsake',
-        caption: '[Add a date or caption if you remember it]',
-        note: '',
+        caption: 'Holding on — gentle, simple, and steady.',
+        note: 'Quiet moments often mean the most.',
         rotation: 1.7,
         aspect: 'square',
         featured: false,
@@ -266,8 +254,8 @@ export const story = {
         src: '/photos/snapchat-portrait.jpg',
         date: null,
         displayDate: 'Saved keepsake',
-        caption: '[Add a date or caption if you remember it]',
-        note: '',
+        caption: 'Soft light and a calm little corner with you.',
+        note: 'One more memory I never wanted to lose.',
         rotation: -2.5,
         aspect: 'portrait',
         featured: false,
@@ -288,7 +276,7 @@ export const story = {
         roman: 'I',
         yearLabel: 'Year One · 2021–2022',
         topic: 'Our conversations',
-        body: '[Write a genuine note about how it felt getting to know each other through those early conversations — editable in src/data/story.js.]',
+        body: "It started so simply on 24 December 2021, without any grand plan or expectation. Somehow, talking to you quickly became the easiest and warmest part of my day — the place I looked forward to returning to.",
         signoff: 'Always glad we spoke.',
       },
       {
@@ -296,7 +284,7 @@ export const story = {
         roman: 'II',
         yearLabel: 'Year Two · 2022–2023',
         topic: 'The memories we created',
-        body: '[Add a real moment or two from this year that you still smile about — nothing invented, only what truly happened.]',
+        body: "Slowly, conversations turned into shared moments and saved frames. Even the simplest photographs from those days still feel full of warmth, like tiny bookmarks I never want to lose.",
         signoff: 'Worth keeping close.',
       },
       {
@@ -304,7 +292,7 @@ export const story = {
         roman: 'III',
         yearLabel: 'Year Three · 2023–2024',
         topic: "The way we've grown",
-        body: '[Share a thoughtful line about how both of you grew and changed over this time.]',
+        body: "Five years is a long time to keep growing alongside someone. Through quiet days, changing routines, and moments that tested us, knowing you has quietly shaped the way I see care, patience, and effort.",
         signoff: 'Grateful to witness it.',
       },
       {
@@ -312,7 +300,7 @@ export const story = {
         roman: 'IV',
         yearLabel: 'Year Four · 2024–2025',
         topic: 'The little things I appreciate about you',
-        body: '[List a few honest, small things about her that you genuinely appreciate — the details only you notice.]',
+        body: "It's never just the big occasions with you — it's your candid laughter, the honesty in how you feel, the warmth you bring into ordinary afternoons, and how unmistakably yourself you always are.",
         signoff: 'More than I say aloud.',
       },
       {
@@ -320,7 +308,7 @@ export const story = {
         roman: 'V',
         yearLabel: 'Year Five · 2025–2026',
         topic: "Everything I've learned from knowing you",
-        body: '[Write what knowing her has taught you about patience, kindness, listening, or caring better.]',
+        body: "Knowing you has taught me that love isn't proven only in celebration — it shows up in how gently we listen when things feel heavy, how honestly we apologize, and how thoughtfully we protect each other's peace.",
         signoff: 'Still learning, sincerely.',
       },
     ],
@@ -373,13 +361,13 @@ export const story = {
     choices: {
       ready: {
         label: "I'm ready to talk",
-        responseTitle: 'Thank you for letting me hear you.',
+        responseTitle: 'Thank you for letting me hear you, Sam.',
         responseBody:
           'Whenever you feel comfortable sending a text or calling, I am here to listen patiently — no rushing, no excuses. (This page does not send or record your choice.)',
       },
       needTime: {
         label: 'I need a little more time',
-        responseTitle: 'Take all the time you need.',
+        responseTitle: 'Take all the time you need, Sam.',
         responseBody:
           "Your pace matters more than any date on the calendar. I respect your space, and I'll be here whenever you're ready. (This page does not send or record your choice.)",
       },
