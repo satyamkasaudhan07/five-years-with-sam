@@ -19,6 +19,7 @@ Thumbs.db
 .bashrc
 .cache/
 .gemini/
+.gitconfig
 .gradle/
 .npm/
 .profile
