@@ -1,0 +1,146 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+    overflow-x: hidden;
+  }
+
+  body {
+    font-family: 'Lora', Georgia, serif;
+    background-color: #faf6f1;
+    color: #3a2b2e;
+    overflow-x: hidden;
+    min-height: 100svh;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+}
+
+/* Subtle organic cotton-paper grain overlay */
+.paper-texture {
+  position: relative;
+}
+
+.paper-texture::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 5;
+  opacity: 0.032;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  background-size: 240px 240px;
+}
+
+/* Warm cotton letter paper with faint stationery lines */
+.letter-paper {
+  background-color: #fdfbf7;
+  background-image:
+    radial-gradient(ellipse at top left, rgba(240, 220, 225, 0.22), transparent 55%),
+    radial-gradient(ellipse at bottom right, rgba(230, 224, 238, 0.22), transparent 55%),
+    repeating-linear-gradient(
+      to bottom,
+      transparent,
+      transparent 31px,
+      rgba(184, 115, 130, 0.085) 31px,
+      rgba(184, 115, 130, 0.085) 32px
+    );
+}
+
+/* Soft washi-tape strip for polaroids */
+.washi-tape {
+  background: linear-gradient(
+    90deg,
+    rgba(240, 220, 225, 0.72) 0%,
+    rgba(248, 238, 240, 0.8) 50%,
+    rgba(230, 224, 238, 0.72) 100%
+  );
+  box-shadow: 0 1px 3px rgba(58, 43, 46, 0.08);
+  backdrop-filter: blur(2px);
+}
+
+.washi-tape-lavender {
+  background: linear-gradient(
+    90deg,
+    rgba(230, 224, 238, 0.76) 0%,
+    rgba(241, 238, 246, 0.84) 50%,
+    rgba(229, 213, 184, 0.62) 100%
+  );
+  box-shadow: 0 1px 3px rgba(58, 43, 46, 0.08);
+  backdrop-filter: blur(2px);
+}
+
+/* Subtle glass surface for floating navigation controls */
+.glass-nav {
+  background: rgba(250, 246, 241, 0.76);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(200, 168, 120, 0.22);
+}
+
+.glass-nav-dark {
+  background: rgba(30, 23, 38, 0.68);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(229, 213, 184, 0.18);
+}
+
+/* 3D envelope / note helpers */
+.perspective-1200 {
+  perspective: 1200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+/* Focus rings for accessibility */
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid #8f4e5d;
+  outline-offset: 2px;
+}
+
+/* Custom thin scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(184, 115, 130, 0.35);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(143, 78, 93, 0.55);
+}
+
+/* Hide scrollbars cleanly where desired (mobile thumbnail strips) */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-sway,
+  .animate-float-soft,
+  .animate-twinkle {
+    animation: none !important;
+  }
+}

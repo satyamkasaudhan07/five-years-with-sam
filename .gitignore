@@ -1,0 +1,26 @@
+# Dependencies & build output
+node_modules/
+dist/
+*.local
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Env / secrets
+.env
+.env.*
+
+# Home directory / sandbox files (never commit!)
+.android/
+.bash_logout
+.bashrc
+.cache/
+.gemini/
+.gradle/
+.npm/
+.profile
+.sudo_as_admin_successful
+upload/
