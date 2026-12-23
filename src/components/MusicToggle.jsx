@@ -75,7 +75,9 @@ export default function MusicToggle({ dark = false }) {
         ) : (
           <VolumeX className="w-3.5 h-3.5 opacity-70" />
         )}
-        <span className="hidden sm:inline">{isPlaying ? 'Sound on' : 'Music'}</span>
+        <span className="hidden sm:inline">
+          {isPlaying ? story.music.title : 'Music'}
+        </span>
       </button>
 
       <AnimatePresence>

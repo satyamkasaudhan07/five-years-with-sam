@@ -26,13 +26,13 @@ export const story = {
   },
 
   // ── Optional Background Music ──────────────────────────────────────────────
-  // Place an audio file you have permission to use at: public/music/our-song.mp3
+  // Place your authorized audio file at: public/music/kinna-sona.mp3
   // Playback only begins when the visitor presses the music toggle button.
   music: {
     enabled: true,
-    src: '/music/our-song.mp3',
-    title: 'Our Song',
-    subtitle: 'Optional background melody',
+    src: '/music/kinna-sona.mp3',
+    title: 'Kinna Sona',
+    subtitle: 'Background melody',
     volume: 0.36,
   },
 

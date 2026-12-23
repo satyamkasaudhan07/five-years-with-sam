@@ -63,7 +63,7 @@ All 13 original uploaded photographs are copied to `public/photos/` with URL-saf
 ## Optional Background Music
 
 1. Place an `.mp3` audio file you have permission to use at:
-   `public/music/our-song.mp3`
+   `public/music/kinna-sona.mp3`
 2. Or update `story.music.src` in `src/data/story.js`.
 3. Playback **only starts after pressing the Music button** (never autoplays). If the file isn't added yet, clicking the button shows a gentle reminder instead of an error.
 

@@ -31,7 +31,7 @@
 ├── README.md
 ├── PROJECT_HANDOFF.md
 ├── public/
-│   ├── music/                  # Place optional our-song.mp3 here
+│   ├── music/                  # Place optional kinna-sona.mp3 here
 │   └── photos/                 # 13 real uploaded photos (HEIC converted to JPEG)
 └── src/
     ├── main.jsx
@@ -90,12 +90,12 @@
   - Optional milestone labels in `origin.timeline` (2022–2025)
   - Optional captions on 2025–2026 and undated Snapchat photos
   - Five year notes in `littleThings.notes`
-  - Optional audio file at `public/music/our-song.mp3`
+  - Optional audio file at `public/music/kinna-sona.mp3`
 - Optional: compress `public/photos/2026-11-10-memory-2.jpg` (~2.7MB) slightly ONLY if loading feels slow on slow mobile networks (keep untouched otherwise).
 
 ## 7. Known Issues / Notes
 - `npm install` warned that `esbuild` postinstall script was blocked by `allowScripts`; verify `npm run build` succeeds cleanly (or run `node node_modules/esbuild/install.js` if Vite complains).
-- `public/music/our-song.mp3` is not bundled (by design, user supplies a licensed song). Clicking Music shows a friendly inline setup tooltip instead of throwing a runtime error.
+- `public/music/kinna-sona.mp3` is not bundled (by design, user supplies a licensed song). Clicking Music shows a friendly inline setup tooltip instead of throwing a runtime error.
 - Google Fonts require internet access; fallback fonts (`Georgia`, `cursive`, `system-ui`) preserve readability offline.
 
 ## 8. Setup & Build Instructions
@@ -115,6 +115,6 @@ npm run preview   # Preview production build
 
 ## 10. Exact Next Steps
 1. Satyam edits `src/data/story.js` with `[Her Name]`, his real apology, captions, and 5 folded year notes.
-2. Optionally drop an audio track at `public/music/our-song.mp3`.
+2. Optionally drop an audio track at `public/music/kinna-sona.mp3`.
 3. Optionally check loading speed on Android over cellular; resize/re-encode `2026-11-10-memory-2.jpg` down to max 1800px height only if needed (preserving EXIF orientation & zero beautification).
 4. Run `npm run build` and deploy behind access control (Cloudflare Access / password protection) or serve privately.
